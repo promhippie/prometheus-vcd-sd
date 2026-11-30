@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.20.1](https://github.com/promhippie/prometheus-vcd-sd/compare/v2.20.0...v2.20.1) (2026-11-30)
+
+### Bugfixes
+
+* **build:** pass GOARM for arm/v6 and arm/v7 docker builds ([9288490](https://github.com/promhippie/prometheus-vcd-sd/commit/9288490b8dbefef5065a41d368268bd70e920602))
+
 ## [2.20.0](https://github.com/promhippie/prometheus-vcd-sd/compare/v2.19.0...v2.20.0) (2026-11-23)
 
 ### Features
