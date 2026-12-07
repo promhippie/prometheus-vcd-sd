@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.21.0](https://github.com/promhippie/prometheus-vcd-sd/compare/v2.20.1...v2.21.0) (2026-12-07)
+
+### Features
+
+* **minor:** update alpine docker tag to v3.25 ([#628](https://github.com/promhippie/prometheus-vcd-sd/issues/628)) ([3998f91](https://github.com/promhippie/prometheus-vcd-sd/commit/3998f911b6c6f6a0bfc7ab33090341092b047809))
+
+### Bugfixes
+
+* **deps:** update alpine:3.25 docker digest to 6944791 ([#630](https://github.com/promhippie/prometheus-vcd-sd/issues/630)) ([0a48048](https://github.com/promhippie/prometheus-vcd-sd/commit/0a480487ccf8df710336adc3a28bee4467e6bb8f))
+
 ## [2.20.1](https://github.com/promhippie/prometheus-vcd-sd/compare/v2.20.0...v2.20.1) (2026-11-30)
 
 ### Bugfixes
