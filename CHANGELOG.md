@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.22.0](https://github.com/promhippie/prometheus-vcd-sd/compare/v2.21.0...v2.22.0) (2026-12-15)
+
+### Features
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.15.0 ([#645](https://github.com/promhippie/prometheus-vcd-sd/issues/645)) ([25519f8](https://github.com/promhippie/prometheus-vcd-sd/commit/25519f89af7032f1dcf3aa9d2aa0bca7d6a44213))
+
+### Bugfixes
+
+* **deps:** update golang:1.27.5-alpine docker digest to 116c17d ([#643](https://github.com/promhippie/prometheus-vcd-sd/issues/643)) ([94104ec](https://github.com/promhippie/prometheus-vcd-sd/commit/94104ec609fefb67f607a66773dd85d575da4cc8))
+* **patch:** update golang docker tag to v1.27.5 ([#637](https://github.com/promhippie/prometheus-vcd-sd/issues/637)) ([5911192](https://github.com/promhippie/prometheus-vcd-sd/commit/59111927dc8eab16043cdae64131090087acc551))
+* **patch:** update module github.com/urfave/cli/v3 to v3.15.1 ([#647](https://github.com/promhippie/prometheus-vcd-sd/issues/647)) ([0256bcc](https://github.com/promhippie/prometheus-vcd-sd/commit/0256bcc1ec80464e670ec9dcf95eecbebe6cfae5))
+* **patch:** update module github.com/urfave/cli/v3 to v3.15.2 ([#648](https://github.com/promhippie/prometheus-vcd-sd/issues/648)) ([7af55a1](https://github.com/promhippie/prometheus-vcd-sd/commit/7af55a1fb6d6605b857c791d94cec8e66a33245a))
+
 ## [2.21.0](https://github.com/promhippie/prometheus-vcd-sd/compare/v2.20.1...v2.21.0) (2026-12-07)
 
 ### Features
