@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.24.0](https://github.com/promhippie/prometheus-vcd-sd/compare/v2.23.0...v2.24.0) (2026-12-28)
+
+### Features
+
+* **minor:** update module github.com/prometheus/common to v0.75.0 ([#665](https://github.com/promhippie/prometheus-vcd-sd/issues/665)) ([e3ca950](https://github.com/promhippie/prometheus-vcd-sd/commit/e3ca9507b02886e355f396173992120aa9c1d8f4))
+* **minor:** update module github.com/urfave/cli/v3 to v3.17.0 ([#668](https://github.com/promhippie/prometheus-vcd-sd/issues/668)) ([c07d1e3](https://github.com/promhippie/prometheus-vcd-sd/commit/c07d1e34e60d6e0ef0ddc9d1e00a4901b80117d1))
+
+### Bugfixes
+
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.1 ([#660](https://github.com/promhippie/prometheus-vcd-sd/issues/660)) ([53a1ac5](https://github.com/promhippie/prometheus-vcd-sd/commit/53a1ac53f298d050be3feba542380f244b028a6c))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.2 ([#663](https://github.com/promhippie/prometheus-vcd-sd/issues/663)) ([1dc4ece](https://github.com/promhippie/prometheus-vcd-sd/commit/1dc4ececc482aee695d8bfab7a2089ed6f18482e))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.3 ([#667](https://github.com/promhippie/prometheus-vcd-sd/issues/667)) ([768383c](https://github.com/promhippie/prometheus-vcd-sd/commit/768383c4dae25f0f52aaae94370a6ec46cf6d9aa))
+* **patch:** update module github.com/urfave/cli/v3 to v3.17.1 ([#670](https://github.com/promhippie/prometheus-vcd-sd/issues/670)) ([213e0b4](https://github.com/promhippie/prometheus-vcd-sd/commit/213e0b48b2c7d3b981b205642d2f711d5428e6c5))
+
 ## [2.23.0](https://github.com/promhippie/prometheus-vcd-sd/compare/v2.22.0...v2.23.0) (2026-12-21)
 
 ### Features
